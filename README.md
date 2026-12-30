@@ -1,43 +1,57 @@
-# Juan David Rodríguez Hernández
+![Juan David Rodríguez Hernández, applied AI for manufacturing](assets/banner.png)
 
-Final-year Mechatronics Engineering student at Universidad Nacional de Colombia, based in Mexico City. I bring AI to industrial processes I know from the shop floor: I have assembled machines, corrected control panels and connected an AI agent to AutoCAD Electrical.
+I connect artificial intelligence with real manufacturing. I am a final-year Mechatronics Engineering student at Universidad Nacional de Colombia, based in Mexico City. This year I assembled an industrial machine almost entirely on my own, and I extended an open-source MCP server so an LLM can draw electrical schematics in AutoCAD Electrical.
 
-## Featured work
+I want to turn specs into machines, and data into business decisions.
 
-### Reinforcement learning that designs circuits
+## Artificial intelligence
 
-An agent designs approximate digital multipliers on a GPU, exports them to Verilog and checks them against every possible input. I wrote the SARSA agent, including the n-step version, and the Q-learning agent.
+### [Reinforcement learning that designs circuits](https://github.com/Miguel-Alvarado7/RL-for-Digital-Multipliers)
 
-- n-step SARSA gave the best 4-bit design: 4.29% mean relative error and a worst-case error of 4.
-- Still open: that design takes 5% more area than an exact multiplier, because the reward only measured error.
+Agents learn to design digital multipliers by trial and error. Each design is exported to Verilog and checked against every possible input. I wrote the n-step SARSA agent for GPU, which gave the best of our 4-bit designs.
 
-[Code](https://github.com/Miguel-Alvarado7/RL-for-Digital-Multipliers) and [my commits](https://github.com/Miguel-Alvarado7/RL-for-Digital-Multipliers/commits?author=JU4NR0D). Team project with the Microelectronics Research Group. Paper in preparation.
+Team project with my university's Microelectronics Research Group, paper in preparation. [See my commits](https://github.com/Miguel-Alvarado7/RL-for-Digital-Multipliers/commits?author=JU4NR0D).
 
-### Deep learning and RL experiments
+### [Deep learning and reinforcement learning experiments](https://github.com/JU4NR0D/deep-learning-and-rl-experiments)
 
-CNN, GNN and MLP on the same data, plus seven agents playing tic-tac-toe. The CNN reached 78.7% against 59.2% for the MLP with a quarter of the parameters, confirmed with McNemar's test.
+Which network sees better, and does size matter? On the same images, our CNN gets 78.7% right. A plain network with four times more parameters gets 59.2%. The repository also compares seven agents that learn tic-tac-toe. Team course work.
 
-[Notebooks and results](https://github.com/JU4NR0D/deep-learning-and-rl-experiments). Team course work.
+### Machine Builder
 
-### Kalman filter for an IMU
+Private for now. I direct AI agents; their software turns a specification into 3D machine models and passes 375 automated tests.
 
-Six-state filter in C++ that estimates roll and pitch from a BMI160 sensor and corrects gyroscope bias in real time. I measured the noise in MATLAB instead of guessing it.
+## Hardware that moves
 
-[Code and derivation](https://github.com/JU4NR0D/Kalman-Filter-for-IMU-BMI160)
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/JU4NR0D/Electronic-Lock-with-Matrix-Keypad-on-FPGA"><img src="https://raw.githubusercontent.com/JU4NR0D/Electronic-Lock-with-Matrix-Keypad-on-FPGA/master/Imagenes/demo.gif" alt="A hand types the password on a keypad and the servo turns"></a>
+      <br><b><a href="https://github.com/JU4NR0D/Electronic-Lock-with-Matrix-Keypad-on-FPGA">Electronic lock</a></b>
+      <br>Type the password and a servo opens the lock. Verilog on an FPGA.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/JU4NR0D/16x2-LCD-Controller-on-FPGA"><img src="https://raw.githubusercontent.com/JU4NR0D/16x2-LCD-Controller-on-FPGA/master/img/demo.gif" alt="An LCD changes its message as the switches move"></a>
+      <br><b><a href="https://github.com/JU4NR0D/16x2-LCD-Controller-on-FPGA">LCD controller</a></b>
+      <br>A display driven from scratch, with no libraries. Verilog on an FPGA.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/JU4NR0D/PWM-Generator-and-Servo-Control-on-FPGA"><img src="https://raw.githubusercontent.com/JU4NR0D/PWM-Generator-and-Servo-Control-on-FPGA/master/img/pwm.png" alt="LED on-time at 25, 50 and 75 percent"></a>
+      <br><b><a href="https://github.com/JU4NR0D/PWM-Generator-and-Servo-Control-on-FPGA">PWM and servo control</a></b>
+      <br>Light and motion controlled by pulses, measured in simulation.
+    </td>
+  </tr>
+</table>
 
-### Machine Builder (private)
-
-I direct AI agents that design industrial machines in Python and CadQuery. Coded rules, not the model, decide whether a design passes. Five concept machines and 375 automated tests so far.
-
-## Digital hardware
-
-- [LCD controller on FPGA](https://github.com/JU4NR0D/16x2-LCD-Controller-on-FPGA)
-- [Electronic lock with matrix keypad](https://github.com/JU4NR0D/Electronic-Lock-with-Matrix-Keypad-on-FPGA)
-- [PWM generator and servo control](https://github.com/JU4NR0D/PWM-Generator-and-Servo-Control-on-FPGA)
+**[Kalman filter for a motion sensor](https://github.com/JU4NR0D/Kalman-Filter-for-IMU-BMI160).** It estimates tilt in real time on an ESP32 and corrects the drift of the gyroscope. C++ and MATLAB, with the full derivation.
 
 ## Tools
 
-Python, PyTorch, scikit-learn, pandas, R, CUDA, C++, MATLAB, Verilog, Git, pytest, MCP, Siemens and Allen-Bradley PLCs, AutoCAD Electrical.
+| | |
+|---|---|
+| **AI and data** | Python, PyTorch, pandas, scikit-learn, CUDA |
+| **Agents and software** | Coding agents, LLM, MCP, Git, pytest, Linux |
+| **Manufacturing** | Allen-Bradley and Siemens PLCs, HMI, Fusion, AutoCAD Electrical, MQTT |
+| **Embedded** | Verilog, C++, MATLAB |
 
 ## Contact
 
