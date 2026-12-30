@@ -46,12 +46,10 @@ Private for now. I direct AI agents; their software turns a specification into 3
 
 ## Tools
 
-| | |
-|---|---|
-| **AI and data** | Python, PyTorch, pandas, scikit-learn, CUDA |
-| **Agents and software** | Coding agents, LLM, MCP, Git, pytest, Linux |
-| **Manufacturing** | Allen-Bradley and Siemens PLCs, HMI, Fusion, AutoCAD Electrical, MQTT |
-| **Embedded** | Verilog, C++, MATLAB |
+- **AI and data:** Python, PyTorch, pandas, scikit-learn, CUDA
+- **Agents and software:** coding agents, LLM, MCP, Git, pytest, Linux
+- **Manufacturing:** Allen-Bradley and Siemens PLCs, HMI, Fusion, AutoCAD Electrical, MQTT
+- **Embedded:** Verilog, C++, MATLAB
 
 ## Contact
 
